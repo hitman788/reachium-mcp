@@ -1,0 +1,26 @@
+{
+  "name": "reachium",
+  "displayName": "Reachium",
+  "version": "1.0.0",
+  "description": "Run LinkedIn outreach and content from Cursor through the hosted Reachium MCP server: read campaigns, leads and inbox conversations, build lead lists, draft campaigns and posts, and send, schedule or launch after a preview and your confirmation.",
+  "author": {
+    "name": "Reachium",
+    "email": "support@reachium.io"
+  },
+  "homepage": "https://www.reachium.io",
+  "repository": "https://github.com/hitman788/reachium-mcp",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "reachium",
+    "linkedin",
+    "linkedin-outreach",
+    "linkedin-automation",
+    "outbound",
+    "prospecting",
+    "lead-generation",
+    "sales",
+    "content",
+    "mcp"
+  ]
+}

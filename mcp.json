@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "reachium": {
+      "type": "http",
+      "url": "https://app.reachium.io/api/mcp"
+    }
+  }
+}
